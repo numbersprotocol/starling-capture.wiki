@@ -1,6 +1,6 @@
 [[Home]]
 
-[Highlight Features]
+[[Highlight Features]]
 
 [[Getting Started]]
 
