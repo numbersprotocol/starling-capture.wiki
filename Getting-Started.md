@@ -1,4 +1,4 @@
-# Getting Started
+## Getting Started
 
 Android Studio 4.0 or later is required.
 
@@ -14,6 +14,6 @@ To install the build to your device (or emulator), follow the steps in [the Andr
 ./gradlew installMasterQa
 ```
 
-## Verification
+### Verification
 
 To verify the signature, create the JSON string from the `SortedProofInformation` class and use it as the message. See the [README](./util/verification/README.md) in `/util/verifcation/` for the Python example.
