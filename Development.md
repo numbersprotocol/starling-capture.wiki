@@ -448,3 +448,24 @@ The verification concept is that
 
 1. If Proof Information is trustworthy, the Asset checksum is trustworthy.
 2. If the Asset checksum is trustworthy, the Asset is trustworthy.
+
+[Example Zip](https://github.com/numbersprotocol/starling-capture/files/8694807/3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014.zip), Sign with Zion is <b>disabled</b>
+
+You can use the [Verification Tool](https://github.com/numbersprotocol/starling-capture/tree/master/util/verification) and replace the testing files for example Zip's files. Do not forget to back up the testing files.
+
+```bash
+$ pwd <starling-capture-root-dir>
+$ unzip <example-zip>
+$ cp 3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014/{signature,information}.json util/verification/tests/assets/
+$ cd util/verification/
+$ poetry run pytest -s
+================================================================ test session starts =================================================================
+platform linux -- Python 3.8.2, pytest-6.1.1, py-1.9.0, pluggy-0.13.1
+rootdir: /home/bafu/codes/starling-capture/util/verification
+collected 2 items                                                                                                                                    
+
+tests/test_verification.py .provider: AndroidOpenSSL, verified: True
+.
+
+================================================================= 2 passed in 0.39s ==================================================================
+```
