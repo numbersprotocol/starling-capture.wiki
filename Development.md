@@ -176,19 +176,22 @@ Example:
 
 #### Signature
 
+`signature.json` provides both a digital signature and a public key. The content of `signature.json` does not equal to the digital signature of a Sorted Proof Information directly.
+
 ``` txt
 [
     {
-        proofHash: String,
-        provider: String,
-        signature: String,
-        publicKey: String
+        proofHash: String,  # raw asset's sha256
+        provider: String,   # cryptographic signing algorithm provider
+        signature: String,  # cryptographic digital signature signed by the private key
+        publicKey: String   # cryptographic public key for verifying the signature above
     },
     ...
 ]
 ```
 
-Example:
+<details>
+<summary>Example (beautified), Sign with Zion is *disabled*:</summary>
 
 ``` json
 [
@@ -207,3 +210,12 @@ Example:
   ...
 ]
 ```
+</details>
+
+<details>
+<summary>Example (raw), Sign with Zion is *disabled*:</summary>
+
+```txt
+[{"proofHash":"3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014","provider":"AndroidOpenSSL","signature":"304502203ced7a2eb4faee3422156066fd8da9afd8a851608f421340c437c3a1f0180fe7022100fdad1b273f5e4851077429ca4b692b223c9f20c0db5140a987aa2c6a86ea286b","publicKey":"3059301306072a8648ce3d020106082a8648ce3d03010703420004813afd7f6ba95fdebeac7812c7ab5af9ca59547b2a73f5aa75accca4e4ad2eb6849d4948a9fcfb8c2b890ba0dfbe4463bbfe4ac163981a93517bfb34598fc850"}]
+```
+</details>
