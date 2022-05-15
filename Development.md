@@ -442,7 +442,7 @@ $ cat signature.json
 
 ### Verification
 
-<img src="https://user-images.githubusercontent.com/292790/168469844-26dbb484-f09a-4555-93cf-6af224951bdb.jpg" width="70%">
+<img src="https://user-images.githubusercontent.com/292790/168469844-26dbb484-f09a-4555-93cf-6af224951bdb.jpg" width="80%">
 
 The verification concept is that
 
