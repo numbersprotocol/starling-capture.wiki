@@ -439,3 +439,12 @@ $ cat signature.json
 [{"proofHash":"3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014","provider":"AndroidOpenSSL","signature":"304502203ced7a2eb4faee3422156066fd8da9afd8a851608f421340c437c3a1f0180fe7022100fdad1b273f5e4851077429ca4b692b223c9f20c0db5140a987aa2c6a86ea286b","publicKey":"3059301306072a8648ce3d020106082a8648ce3d03010703420004813afd7f6ba95fdebeac7812c7ab5af9ca59547b2a73f5aa75accca4e4ad2eb6849d4948a9fcfb8c2b890ba0dfbe4463bbfe4ac163981a93517bfb34598fc850"}]
 ```
 </details>
+
+### Verification
+
+<img src="https://user-images.githubusercontent.com/292790/168469844-26dbb484-f09a-4555-93cf-6af224951bdb.jpg" width="70%">
+
+The verification concept is that
+
+1. If Proof Information is trustworthy, the Asset checksum is trustworthy.
+2. If the Asset checksum is trustworthy, the Asset is trustworthy.
