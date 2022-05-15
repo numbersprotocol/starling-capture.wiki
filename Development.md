@@ -407,7 +407,7 @@ $ cat information.json
 [
     {
         proofHash: Hex String,  # raw asset's sha256
-        provider: String,   # cryptographic signing algorithm provider
+        provider: String,       # cryptographic signing algorithm provider
         signature: Hex String,  # cryptographic digital signature signed by the private key
         publicKey: Hex String   # cryptographic public key for verifying the signature above
     },
