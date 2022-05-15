@@ -142,43 +142,268 @@ The `SortedProofInformation` class provides the message of signature provider.
         mimeType: String,
         timestamp: Long
     },
-    information: [{
-        proofHash: String,
-        provider: String,
-        name: String,
-        value: String
+    information: [
+        {
+            provider: String,
+            name: String,
+            value: String
+        },
+        ...
+    ]
+}
+```
+
+<details>
+<summary>Example (beautified), Sign with Zion is <b>disabled</b>:</summary>
+
+```bash
+$ jq . information.json
+{
+  "proof": {
+    "hash": "3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014",
+    "mimeType": "image/jpeg",
+    "timestamp": 1652606172402
+  },
+  "information": [
+    {
+      "provider": "InfoSnapshot",
+      "name": "Accelerometer",
+      "value": "[0.4421997, 6.9092345, 6.9160113]"
     },
-    ...
+    {
+      "provider": "InfoSnapshot",
+      "name": "Board",
+      "value": "QC_Reference_Phone"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Brand",
+      "value": "Htc"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Country",
+      "value": "United States"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Accuracy",
+      "value": "17.307"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Address",
+      "value": "No. 62, Anping Rd, Zhonghe District, New Taipei City, Taiwan 235"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Altitude",
+      "value": "27.399999618530273"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Bearing",
+      "value": "0.0"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Latitude",
+      "value": "24.9960048"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Longitude",
+      "value": "121.5104486"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Speed",
+      "value": "0.0"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Current GPS Timestamp",
+      "value": "2022-05-15T09:16:13.438Z"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Device Build Fingerprint",
+      "value": "Htc/bre2exdugl_00400/htc_bre2exdugl:8.1.0/OPM1.171019.011/200630:user/release-keys"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Device Build ID",
+      "value": "1.15.709.1"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Device Build Tags",
+      "value": "release-keys"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Device Build Time",
+      "value": "6/30/20 8:16 PM"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Device Build Type",
+      "value": "user"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Device Name",
+      "value": "htc_bre2exdugl"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "End Product Name",
+      "value": "EXODUS 1s"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Game Rotation Vector",
+      "value": "UNSUPPORTED"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Geomagnetic Rotation Vector",
+      "value": "[0.4146733, -0.044002537, 0.09306122, 0.9041181, 0.0]"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Gravity",
+      "value": "[1.7164232, 7.280239, 6.3422546]"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Gyroscope",
+      "value": "UNSUPPORTED"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Hardware",
+      "value": "qcom"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Hash of Android ID",
+      "value": "0fa0b3f57c76d453433151b46ed2f6562bd31183f1e21d0c092318e519a9aed5"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Language",
+      "value": "English"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Accuracy",
+      "value": "15.709"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Address",
+      "value": "No. 62, Anping Rd, Zhonghe District, New Taipei City, Taiwan 235"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Altitude",
+      "value": "27.399999618530273"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Bearing",
+      "value": "0.0"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Latitude",
+      "value": "24.996015"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Longitude",
+      "value": "121.5104355"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Speed",
+      "value": "0.0"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Last Known GPS Timestamp",
+      "value": "2022-05-15T09:03:14.455Z"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Light",
+      "value": "[6.0]"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Linear Accelerometer",
+      "value": "[-1.2052132, -0.11499733, 0.21131894]"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Magnetic Field",
+      "value": "[-0.09765625, -6.1523438, -77.83144]"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Manufacturer",
+      "value": "HTC"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Name",
+      "value": "English (United States)"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Overall Product Name",
+      "value": "bre2exdugl_00400"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Rotation Vector",
+      "value": "[0.4130853, -0.04073075, 0.08709024, 0.90559506, 0.0]"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Script",
+      "value": ""
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Timestamp",
+      "value": "2022-05-15T09:16:22.898Z"
+    },
+    {
+      "provider": "InfoSnapshot",
+      "name": "Variant",
+      "value": ""
+    }
   ]
 }
 ```
+</details>
 
-Example:
+<details>
+<summary>Example (raw), Sign with Zion is <b>disabled</b>:</summary>
 
-``` json
-{
-   "proof":{
-      "hash":"1837bc2c546d46c705204cf9f857b90b1dbffd2a7988451670119945ba39a10b",
-      "mimeType":"image/jpeg",
-      "timestamp":123456789
-   },
-   "information":[
-      {
-         "proofHash":"1837bc2c546d46c705204cf9f857b90b1dbffd2a7988451670119945ba39a10b",
-         "provider":"ProofMode",
-         "name":"Current Location",
-         "value":"121.0, 23.0"
-      },
-      ...
-   ]
-}
+```bash
+$ cat information.json
+{"proof":{"hash":"3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014","mimeType":"image/jpeg","timestamp":1652606172402},"information":[{"provider":"InfoSnapshot","name":"Accelerometer","value":"[0.4421997, 6.9092345, 6.9160113]"},{"provider":"InfoSnapshot","name":"Board","value":"QC_Reference_Phone"},{"provider":"InfoSnapshot","name":"Brand","value":"Htc"},{"provider":"InfoSnapshot","name":"Country","value":"United States"},{"provider":"InfoSnapshot","name":"Current GPS Accuracy","value":"17.307"},{"provider":"InfoSnapshot","name":"Current GPS Address","value":"No. 62, Anping Rd, Zhonghe District, New Taipei City, Taiwan 235"},{"provider":"InfoSnapshot","name":"Current GPS Altitude","value":"27.399999618530273"},{"provider":"InfoSnapshot","name":"Current GPS Bearing","value":"0.0"},{"provider":"InfoSnapshot","name":"Current GPS Latitude","value":"24.9960048"},{"provider":"InfoSnapshot","name":"Current GPS Longitude","value":"121.5104486"},{"provider":"InfoSnapshot","name":"Current GPS Speed","value":"0.0"},{"provider":"InfoSnapshot","name":"Current GPS Timestamp","value":"2022-05-15T09:16:13.438Z"},{"provider":"InfoSnapshot","name":"Device Build Fingerprint","value":"Htc/bre2exdugl_00400/htc_bre2exdugl:8.1.0/OPM1.171019.011/200630:user/release-keys"},{"provider":"InfoSnapshot","name":"Device Build ID","value":"1.15.709.1"},{"provider":"InfoSnapshot","name":"Device Build Tags","value":"release-keys"},{"provider":"InfoSnapshot","name":"Device Build Time","value":"6/30/20 8:16 PM"},{"provider":"InfoSnapshot","name":"Device Build Type","value":"user"},{"provider":"InfoSnapshot","name":"Device Name","value":"htc_bre2exdugl"},{"provider":"InfoSnapshot","name":"End Product Name","value":"EXODUS 1s"},{"provider":"InfoSnapshot","name":"Game Rotation Vector","value":"UNSUPPORTED"},{"provider":"InfoSnapshot","name":"Geomagnetic Rotation Vector","value":"[0.4146733, -0.044002537, 0.09306122, 0.9041181, 0.0]"},{"provider":"InfoSnapshot","name":"Gravity","value":"[1.7164232, 7.280239, 6.3422546]"},{"provider":"InfoSnapshot","name":"Gyroscope","value":"UNSUPPORTED"},{"provider":"InfoSnapshot","name":"Hardware","value":"qcom"},{"provider":"InfoSnapshot","name":"Hash of Android ID","value":"0fa0b3f57c76d453433151b46ed2f6562bd31183f1e21d0c092318e519a9aed5"},{"provider":"InfoSnapshot","name":"Language","value":"English"},{"provider":"InfoSnapshot","name":"Last Known GPS Accuracy","value":"15.709"},{"provider":"InfoSnapshot","name":"Last Known GPS Address","value":"No. 62, Anping Rd, Zhonghe District, New Taipei City, Taiwan 235"},{"provider":"InfoSnapshot","name":"Last Known GPS Altitude","value":"27.399999618530273"},{"provider":"InfoSnapshot","name":"Last Known GPS Bearing","value":"0.0"},{"provider":"InfoSnapshot","name":"Last Known GPS Latitude","value":"24.996015"},{"provider":"InfoSnapshot","name":"Last Known GPS Longitude","value":"121.5104355"},{"provider":"InfoSnapshot","name":"Last Known GPS Speed","value":"0.0"},{"provider":"InfoSnapshot","name":"Last Known GPS Timestamp","value":"2022-05-15T09:03:14.455Z"},{"provider":"InfoSnapshot","name":"Light","value":"[6.0]"},{"provider":"InfoSnapshot","name":"Linear Accelerometer","value":"[-1.2052132, -0.11499733, 0.21131894]"},{"provider":"InfoSnapshot","name":"Magnetic Field","value":"[-0.09765625, -6.1523438, -77.83144]"},{"provider":"InfoSnapshot","name":"Manufacturer","value":"HTC"},{"provider":"InfoSnapshot","name":"Name","value":"English (United States)"},{"provider":"InfoSnapshot","name":"Overall Product Name","value":"bre2exdugl_00400"},{"provider":"InfoSnapshot","name":"Rotation Vector","value":"[0.4130853, -0.04073075, 0.08709024, 0.90559506, 0.0]"},{"provider":"InfoSnapshot","name":"Script","value":""},{"provider":"InfoSnapshot","name":"Timestamp","value":"2022-05-15T09:16:22.898Z"},{"provider":"InfoSnapshot","name":"Variant","value":""}]}
 ```
+</details>
 
 #### Signature
 
 `signature.json` provides both a digital signature and a public key. The content of `signature.json` does not equal to the digital signature of a Sorted Proof Information directly.
 
-``` txt
+```txt
 [
     {
         proofHash: String,  # raw asset's sha256
@@ -191,31 +416,26 @@ Example:
 ```
 
 <details>
-<summary>Example (beautified), Sign with Zion is *disabled*:</summary>
+<summary>Example (beautified), Sign with Zion is <b>disabled</b>:</summary>
 
-``` json
+```bash
+$ jq . signature.json
 [
   {
-    "proofHash": "845ace0144620a18abf1d73c1dceaa51ea78cd5d791dbbbd2368d75260431bd9",
+    "proofHash": "3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014",
     "provider": "AndroidOpenSSL",
-    "signature": "3046022100b96babf7fb1a374792ce47cebdf0b5a40166352a4e8aed2d8e84a04699898c72022100ec0646e318a0701f794fd0a3dc28da41ff864a1f9156e694b890a1800edd86b0",
-    "publicKey": "3059301306072a8648ce3d020106082a8648ce3d030107034200043e4ba565aa9158b9aeafc1bb4a970bfc7fcdcc398c35bb525aedd37bbf459dbd30868b909ec6b78f7904474c225e02f45c2384b0f4ece0d68e2c3c84fce04686"
-  },
-  {
-    "proofHash": "845ace0144620a18abf1d73c1dceaa51ea78cd5d791dbbbd2368d75260431bd9",
-    "provider": "Zion",
-    "signature": "3045022100dbfe89fe13a4758f2124fc35d440d6ca8a6b3c3d72429a3a70b3a8146695c0db02204d8d387bba770d16e100e05109061897013317682a8cd2ac45162d381effa1ee",
-    "publicKey": "Session:\n3059301306072a8648ce3d020106082a8648ce3d03010703420004b4b85c26384dda113f029cfb3b71c1769a44f78093b91b8bd5965506dc3ea00b4abc780d93a23f4dda5ae65c95f61a31a808b2e22f654cfcf2b76905046f4992\n\nReceive:\n03583ea032d0607a9d0d9748b445e4e170277921ed3eebec10795521be11a2f04d\n\nSend:\n03583ea032d0607a9d0d9748b445e4e170277921ed3eebec10795521be11a2f04d"
-  },
-  ...
+    "signature": "304502203ced7a2eb4faee3422156066fd8da9afd8a851608f421340c437c3a1f0180fe7022100fdad1b273f5e4851077429ca4b692b223c9f20c0db5140a987aa2c6a86ea286b",
+    "publicKey": "3059301306072a8648ce3d020106082a8648ce3d03010703420004813afd7f6ba95fdebeac7812c7ab5af9ca59547b2a73f5aa75accca4e4ad2eb6849d4948a9fcfb8c2b890ba0dfbe4463bbfe4ac163981a93517bfb34598fc850"
+  }
 ]
 ```
 </details>
 
 <details>
-<summary>Example (raw), Sign with Zion is *disabled*:</summary>
+<summary>Example (raw), Sign with Zion is <b>disabled</b>:</summary>
 
-```txt
+```bash
+$ cat signature.json
 [{"proofHash":"3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014","provider":"AndroidOpenSSL","signature":"304502203ced7a2eb4faee3422156066fd8da9afd8a851608f421340c437c3a1f0180fe7022100fdad1b273f5e4851077429ca4b692b223c9f20c0db5140a987aa2c6a86ea286b","publicKey":"3059301306072a8648ce3d020106082a8648ce3d03010703420004813afd7f6ba95fdebeac7812c7ab5af9ca59547b2a73f5aa75accca4e4ad2eb6849d4948a9fcfb8c2b890ba0dfbe4463bbfe4ac163981a93517bfb34598fc850"}]
 ```
 </details>
