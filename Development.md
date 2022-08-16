@@ -442,16 +442,12 @@ $ cat signature.json
 
 ### Verification
 
-<img src="https://user-images.githubusercontent.com/292790/168469844-26dbb484-f09a-4555-93cf-6af224951bdb.jpg" width="80%">
-
 The verification concept is that
 
 1. If Proof Information is trustworthy, the Asset checksum is trustworthy.
 2. If the Asset checksum is trustworthy, the Asset is trustworthy.
 
-[Example Zip](https://github.com/numbersprotocol/starling-capture/files/8694807/3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014.zip), Sign with Zion is <b>disabled</b>
-
-You can use the [Verification Tool](https://github.com/numbersprotocol/starling-capture/tree/master/util/verification) and replace the testing files for example Zip's files. Do not forget to back up the testing files.
+The [Verification Tool](https://github.com/numbersprotocol/starling-capture/tree/master/util/verification) and [starling-capture-verification-examples.zip](https://github.com/numbersprotocol/starling-capture/files/9348273/starling-capture-verification-examples.zip) demonstrate the steps to verify the signatures.
 
 ```bash
 $ pwd <starling-capture-root-dir>
