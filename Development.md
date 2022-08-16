@@ -450,18 +450,40 @@ The verification concept is that
 The [Verification Tool](https://github.com/numbersprotocol/starling-capture/tree/master/util/verification) and [starling-capture-verification-examples.zip](https://github.com/numbersprotocol/starling-capture/files/9348273/starling-capture-verification-examples.zip) demonstrate the steps to verify the signatures.
 
 ```bash
-$ pwd <starling-capture-root-dir>
-$ unzip <example-zip>
-$ cp 3eb44256eb98c9d43c48ed0dcbc660e8dafa9bdf54abf4da406846cea8311014/{signature,information}.json util/verification/tests/assets/
 $ cd util/verification/
-$ poetry run pytest -s
-================================================================ test session starts =================================================================
-platform linux -- Python 3.8.2, pytest-6.1.1, py-1.9.0, pluggy-0.13.1
-rootdir: /home/bafu/codes/starling-capture/util/verification
-collected 2 items                                                                                                                                    
 
-tests/test_verification.py .provider: AndroidOpenSSL, verified: True
-.
+$ unzip starling-capture-verification-examples.zip
 
-================================================================= 2 passed in 0.39s ==================================================================
+$ ./verify.sh starling-capture-verification-examples/1.8.0/d7a07fafcbafceb5d626d673f0aabdb4db9d4ce6058f4e9859380831e556aa5a
+Verification result: Pass
+
+Summary:
+        SW key verification: True
+        HW key verification (Zion): False
+        HW key verification classic (Zion): False
+        HW session key verification (Zion): False
+        HW session key verification classic (Zion): True
+
+Wallet Addresses:
+        Zion singer wallet address: 0x5f5ad77f4f924232a6e486216ddefba8a732b96b
+
+Note
+        1. For the HW-related verifications, only one of them will be True.
+
+$ ./verify.sh starling-capture-verification-examples/1.9.2/7e96c9fe16f96540de449a422852138d723c9ae80269fe4ae0e802323bf6ac7d 
+Verification result: Pass
+
+Summary:
+        SW key verification: True
+        HW key verification (Zion): False
+        HW key verification classic (Zion): False
+        HW session key verification (Zion): True
+        HW session key verification classic (Zion): False
+
+Wallet Addresses:
+        Zion singer wallet address: 0x5f5ad77f4f924232a6e486216ddefba8a732b96b
+        Recovered wallet address: 0x5f5ad77f4f924232a6e486216ddefba8a732b96b
+
+Note
+        1. For the HW-related verifications, only one of them will be True.
 ```
