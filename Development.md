@@ -487,3 +487,15 @@ Wallet Addresses:
 Note
         1. For the HW-related verifications, only one of them will be True.
 ```
+
+Before v1.9.2, Starling Capture uses "classic" signature/verification. The signature and verification flow charts are below.
+
+![Starling - 22 08 11 Zion signature and verification](https://user-images.githubusercontent.com/292790/184811967-25f29e9b-473f-40ee-b79d-ae9d650550d8.jpg)
+
+![Starling - 22 08 11 Zion session-based signature and verification](https://user-images.githubusercontent.com/292790/184811977-89a89c11-15a2-4397-bc53-f62e581cee45.jpg)
+
+![Starling - 22 08 11 Zion signature and verification classic](https://user-images.githubusercontent.com/292790/184811864-9e83b88a-652b-4ae7-bc54-01ce1073dca2.jpg)
+
+![Starling - 22 08 11 Zion session-based signature and verification classic](https://user-images.githubusercontent.com/292790/184811936-5a14b20b-c898-490c-8b3e-df16b2dae82d.jpg)
+
+
