@@ -449,6 +449,8 @@ The verification concept is that
 
 The [Verification Tool](https://github.com/numbersprotocol/starling-capture/tree/master/util/verification) and [starling-capture-verification-examples.zip](https://github.com/numbersprotocol/starling-capture/files/9348273/starling-capture-verification-examples.zip) demonstrate the steps to verify the signatures.
 
+`verify.sh` is a wrapper of `starling_capture_verifier.py`. If you want to assign the metadata (information.json) and signature (signature.json) individually, you can use `starling_capture_verifier.py`.
+
 ```bash
 $ cd util/verification/
 
