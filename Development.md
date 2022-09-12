@@ -505,7 +505,7 @@ Zion session-based signature and verification classic (< v1.9.2)
 
 ## Verification for v1.7.x
 
-The known regression in v1.7.x (non-public pre-release) was due to that signatures were generated before the completion of HW metadata collection ([#122](https://github.com/numbersprotocol/starling-capture/issues/122)). The issue was first introduced by [commit a1f381df ](https://github.com/numbersprotocol/starling-capture/commit/a1f381dff123e3f036c72539d355df73be0e2466) on 12 Oct 2020 and fixed 11 days after (23 Oct 2020) by [commit 5f53d87](https://github.com/numbersprotocol/starling-capture/commit/5f53d87f17a71cb490e8aa8bb746c0c1faba430d).
+The known regression in v1.7.x (non-public pre-release) was due to that signatures were generated before the completion of HW metadata collection ([#122](https://github.com/numbersprotocol/starling-capture/issues/122)). The issue was first introduced by [commit `a1f381df` ](https://github.com/numbersprotocol/starling-capture/commit/a1f381dff123e3f036c72539d355df73be0e2466) on 12 Oct 2020 and fixed 11 days after (23 Oct 2020) by [commit `5f53d87`](https://github.com/numbersprotocol/starling-capture/commit/5f53d87f17a71cb490e8aa8bb746c0c1faba430d).
 
 Tips for verifying v1.7.0 metadata
 
