@@ -24,13 +24,10 @@ const val token = "token 0123456789abcdef"
 
 # Build Types
 
-## Debug
-
-* LeakCanary is enabled.
-
-## QA
-
-* The quality of this build type should be product-ready. Thus, it should not contain any visible debugging artifacts (e.g. LeakCanary) except error messages. 
+1. Debug
+    * LeakCanary is enabled.
+2. QA
+    * The quality of this build type should be product-ready. Thus, it should not contain any visible debugging artifacts (e.g. LeakCanary) except error messages. 
 
 # Tech Stack
 
