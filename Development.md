@@ -505,9 +505,7 @@ Zion session-based signature and verification classic (< v1.9.2)
 
 ## Verification for v1.7.x
 
-Starling Capture keeps experimenting with new concepts and iterating fast. The release/pre-release tags do not guarantee product quality.
-
-The known regression in v1.7.x (non-public pre-release) is that signature will be generated before completing HW metadata collection ([#122](https://github.com/numbersprotocol/starling-capture/issues/122)) which had been fixed by [commit 5f53d87](https://github.com/numbersprotocol/starling-capture/commit/5f53d87f17a71cb490e8aa8bb746c0c1faba430d).
+The known regression in v1.7.x (non-public pre-release) was due to that signatures were generated before the completion of HW metadata collection ([#122](https://github.com/numbersprotocol/starling-capture/issues/122)). The issue was first introduced by [commit a1f381df ](https://github.com/numbersprotocol/starling-capture/commit/a1f381dff123e3f036c72539d355df73be0e2466) on 12 Oct 2020 and fixed 11 days after (23 Oct 2020) by [commit 5f53d87](https://github.com/numbersprotocol/starling-capture/commit/5f53d87f17a71cb490e8aa8bb746c0c1faba430d).
 
 Tips for verifying v1.7.0 metadata
 
@@ -521,3 +519,5 @@ Tips for verifying v1.7.0 metadata
     ```
     {"proof":{"hash":"8e57db457dfb242405f31122318990cac21450a4bfed424e722a964ede1fe8e8","mimeType":"image/jpeg","timestamp":1662967587804},"information":[]}
     ```
+
+Please kindly be noted that since Starling Capture is a project to experiment with new concepts, fast iteration and sometimes unmatured technologies are expected. It is always safer to use the latest tagged version instead of the old versions.
