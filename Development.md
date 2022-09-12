@@ -503,4 +503,21 @@ Zion session-based signature and verification classic (< v1.9.2)
 
 ![Starling - 22 08 11 Zion session-based signature and verification classic](https://user-images.githubusercontent.com/292790/184811936-5a14b20b-c898-490c-8b3e-df16b2dae82d.jpg)
 
+## Verification for v1.7.x
 
+Starling Capture keeps experimenting with new concepts and iterating fast. The release/pre-release tags do not guarantee product quality.
+
+The known regression in v1.7.x (non-public pre-release) is that signature will be generated before completing HW metadata collection ([#122](https://github.com/numbersprotocol/starling-capture/issues/122)) which had been fixed by [commit 5f53d87](https://github.com/numbersprotocol/starling-capture/commit/5f53d87f17a71cb490e8aa8bb746c0c1faba430d).
+
+Tips for verifying v1.7.0 metadata
+
+1. Metadata (`information.json`) ends with "noeol"
+    1. Open Node.js
+    2. Create metadata JSON object
+    3. Save file by running `fs.writeFileSync("information.json", JSON.stringify(metadataObj))`
+2. Make value of the `information` key to be an empty list
+3. Make metadata look like
+
+    ```
+    {"proof":{"hash":"8e57db457dfb242405f31122318990cac21450a4bfed424e722a964ede1fe8e8","mimeType":"image/jpeg","timestamp":1662967587804},"information":[]}
+    ```
