@@ -32,16 +32,16 @@ const val token = "token 0123456789abcdef"
 # Tech Stack
 
 1. Kotlin
-  * Coroutine
-  * [Flow](https://kotlinlang.org/docs/reference/coroutines/flow.html)
+    * Coroutine
+    * [Flow](https://kotlinlang.org/docs/reference/coroutines/flow.html)
 2. AndroidX
 3. [MVVM Architecture](https://developer.android.com/jetpack/guide)
 4. Android Architecture Component
-  * Paging Library
-  * Work Manager
-  * Preference Library
-  * Navigation Component
-  * Room Database
+    * Paging Library
+    * Work Manager
+    * Preference Library
+    * Navigation Component
+    * Room Database
 5. [Material Component](https://material.io/develop/android/docs/getting-started/)
 6. [Koin](https://insert-koin.io/) - dependecy injection
 7. Retrofit - networking
