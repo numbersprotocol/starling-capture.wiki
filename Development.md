@@ -31,30 +31,30 @@ const val token = "token 0123456789abcdef"
 
 # Tech Stack
 
-* Kotlin
+1. Kotlin
   * Coroutine
   * [Flow](https://kotlinlang.org/docs/reference/coroutines/flow.html)
-* AndroidX
-* [MVVM Architecture](https://developer.android.com/jetpack/guide)
-* Android Architecture Component
+2. AndroidX
+3. [MVVM Architecture](https://developer.android.com/jetpack/guide)
+4. Android Architecture Component
   * Paging Library
   * Work Manager
   * Preference Library
   * Navigation Component
   * Room Database
-* [Material Component](https://material.io/develop/android/docs/getting-started/)
-* [Koin](https://insert-koin.io/) - dependecy injection
-* Retrofit - networking
-* Moshi - proof serialization
-* Coil - image loading
-* Timber - logging
-* LeakCanary - memory leak detection
+5. [Material Component](https://material.io/develop/android/docs/getting-started/)
+6. [Koin](https://insert-koin.io/) - dependecy injection
+7. Retrofit - networking
+8. Moshi - proof serialization
+9. Coil - image loading
+10. Timber - logging
+11. LeakCanary - memory leak detection
 
 # Contribution
 
-* The committed codes should pass all GitHub workflows.
-* The committed codes should not have warnings from Android Studio linter. You can use `./gradlew lint` to verify.
-* The committed codes should not have memory leak reports by LeakCanary, which is enabled in the _debug_ variant. 
+1. The committed codes should pass all GitHub workflows.
+2. The committed codes should not have warnings from Android Studio linter. You can use `./gradlew lint` to verify.
+3. The committed codes should not have memory leak reports by LeakCanary, which is enabled in the _debug_ variant. 
 
 ## Convention
 
