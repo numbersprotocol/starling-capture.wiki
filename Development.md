@@ -1,19 +1,17 @@
-## Development
+# Product Flavors
 
-### Product Flavors
-
-#### Master (Main) Flavor
+## Master (Main) Flavor
 
 * This is the public flavor. 
 * It should be always buildable without manual configurations.
 * This flavor only contains a sample publisher.
 
-#### Numbers Flavor
+## Numbers Flavor
 
 * __This is an internal product flavor, which cannot be build directly.__
 * Crashlytics is enabled.
 
-##### Build Requirements
+### Build Requirements
 
 Place the information required by the numbers backend in `./app/src/main/.../publisher/numbers_storage/Token.kt`. For example:
 
@@ -24,17 +22,17 @@ const val baseUrl = "https://sample.com"
 const val token = "token 0123456789abcdef"
 ```
 
-### Build Types
+# Build Types
 
-#### Debug
+## Debug
 
 * LeakCanary is enabled.
 
-#### QA
+## QA
 
 * The quality of this build type should be product-ready. Thus, it should not contain any visible debugging artifacts (e.g. LeakCanary) except error messages. 
 
-### Tech Stack
+# Tech Stack
 
 * Kotlin
   * Coroutine
@@ -55,13 +53,13 @@ const val token = "token 0123456789abcdef"
 * Timber - logging
 * LeakCanary - memory leak detection
 
-### Contribution
+# Contribution
 
 * The committed codes should pass all GitHub workflows.
 * The committed codes should not have warnings from Android Studio linter. You can use `./gradlew lint` to verify.
 * The committed codes should not have memory leak reports by LeakCanary, which is enabled in the _debug_ variant. 
 
-#### Convention
+## Convention
 
 The name in `string.xml` should match the English content in snake case. If the content of the string is a long message, the name should start with `message_`. For example:
 
@@ -70,11 +68,11 @@ The name in `string.xml` should match the English content in snake case. If the 
 <string name="message_are_you_sure">The action cannot be undone.</string>
 ```
 
-### Architecture
+# Architecture
 
 ![architecture](https://user-images.githubusercontent.com/14951000/84884284-1a53ce80-b0c4-11ea-99c3-4aea6a4cf276.png)
 
-#### Source Providers
+## Source Providers
 
 Currently, three types of media source are implemented:
 
@@ -84,7 +82,7 @@ Currently, three types of media source are implemented:
 
 The components regarding media source should be placed in `./app/src/main/.../source/`.
 
-#### Information Providers
+## Information Providers
 
 Currently, we only use [android-info-snapshot](https://github.com/numbersprotocol/android-info-snapshot) as information provider. The components regarding information collection should be placed in `./app/src/main/.../collector/information/`.
 
@@ -94,7 +92,7 @@ To add new information provider,
 1. Override the `provideInformation()` method.
 1. Store the information to the DB with `InformationRepository` class.
 
-#### Signature Providers
+## Signature Providers
 
 Currently, two types of signature provider are implemented:
 
@@ -110,7 +108,7 @@ To add new signature provider,
 1. Sign the `SortedProofInformation` from the given proof hash.
 1. Store the signature to the DB with `SignatureRepository` class.
 
-#### Publishers
+## Publishers
 
 Currently, we only provide a sample publisher which does nothing.
 
@@ -118,20 +116,20 @@ The components regarding information collection should be placed in `./app/src/m
 
 To add new signature provider, see the `SampleProofPublisher` class for details.
 
-### Data Flow
+# Data Flow
 
 ![dataflow](https://user-images.githubusercontent.com/14951000/86208732-af19fa00-bba3-11ea-97fe-0b8c2064c96a.png)
 
-#### Steps in `ProofCollector`
+## Steps in `ProofCollector`
 
 1. Store the proof raw file into the internal directory.
 1. Store the hash of proof into proof repository.
 1. Collect information.
 1. Sign the proof and its collected information even if some information providers failed.
 
-### Serialization Schema
+# Serialization Schema
 
-#### `SortedProofInformation` (Metadata)
+## `SortedProofInformation` (Metadata)
 
 The `SortedProofInformation` class provides the message of signature provider.
 
@@ -399,7 +397,7 @@ $ cat information.json
 ```
 </details>
 
-#### Signature
+## Signature
 
 `signature.json` provides both a digital signature and a public key. The content of `signature.json` does not equal to the digital signature of a Sorted Proof Information directly.
 
@@ -440,7 +438,7 @@ $ cat signature.json
 ```
 </details>
 
-### Verification
+# Verification
 
 The verification concept is that
 
